@@ -1,0 +1,19 @@
+# PJM download outputs
+rt_hrl_lmps_*.csv
+rt_hrl_lmps_*.json
+rt_hrl_lmps_*.ndjson
+*.part_*.csv
+*.part_*.json
+*.part_*.ndjson
+
+# Downloaded reference artifacts
+settings.json
+main.bundle.js
+definition_response.txt
+rt_hrl_lmps_metadata.json
+rt_hrl_lmps_range.json
+rt_hrl_lmps_sample.json
+
+# OPSD data
+opsd-time_series-2020-10-06.zip
+opsd-time_series-2020-10-06/

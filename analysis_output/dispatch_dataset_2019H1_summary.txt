@@ -1,0 +1,3 @@
+Rows written: 576
+Experiment days: 24
+Missing LMP hours: 0
