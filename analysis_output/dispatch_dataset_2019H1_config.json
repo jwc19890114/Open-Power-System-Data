@@ -31,6 +31,7 @@
   ],
   "max_load_mw": 400.0,
   "wind_cap_mw": 40.0,
+  "thermal_min_ratio": 0.6,
   "load_weights": {
     "industrial": 0.6,
     "commercial": 0.2,

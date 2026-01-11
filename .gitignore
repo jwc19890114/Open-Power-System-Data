@@ -17,3 +17,11 @@ rt_hrl_lmps_sample.json
 # OPSD data
 opsd-time_series-2020-10-06.zip
 opsd-time_series-2020-10-06/
+
+# Local outputs and environments
+.venv_analysis/
+REPORT/
+analysis_output_2/
+analysis_output_3/
+finalData.zip
+finalData/

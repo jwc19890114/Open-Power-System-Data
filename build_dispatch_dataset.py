@@ -14,6 +14,7 @@ DEFAULT_PNODE = "PJM-RTO"
 DEFAULT_TYPE = "ZONE"
 DEFAULT_MAX_LOAD_MW = 400.0
 DEFAULT_WIND_CAP_MW = 40.0
+DEFAULT_THERMAL_MIN_RATIO = 0.6
 
 
 def iter_selected_mondays(year: int, start_month: int, end_month: int) -> List[dt.date]:
@@ -202,6 +203,12 @@ def main() -> int:
         default=DEFAULT_WIND_CAP_MW,
         help="Wind capacity (MW).",
     )
+    parser.add_argument(
+        "--thermal-min-ratio",
+        type=float,
+        default=DEFAULT_THERMAL_MIN_RATIO,
+        help="Thermal minimum output ratio of max load (0-1).",
+    )
     args = parser.parse_args()
 
     selected_dates = iter_selected_mondays(2019, 1, 6)
@@ -231,6 +238,7 @@ def main() -> int:
         "selected_dates": [d.isoformat() for d in selected_dates],
         "max_load_mw": args.max_load_mw,
         "wind_cap_mw": args.wind_cap_mw,
+        "thermal_min_ratio": args.thermal_min_ratio,
         "load_weights": {"industrial": 0.6, "commercial": 0.2, "residential": 0.2},
         "forecast_error_range": "±5% to ±10% per hour",
     }
